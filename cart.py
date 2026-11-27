@@ -10,5 +10,5 @@
             raise ValueError("Ціна товару не може бути від'ємною")
 
     subtotal = sum(prices)
-    total = subtotal * (1 + discount / 100)
+    total = subtotal * (1 - discount / 100)
     return round(total, 2)
